@@ -1,0 +1,18 @@
+{
+  "name": "ArisanApp \u2014 Dashboard & Undian Spin",
+  "short_name": "ArisanApp",
+  "description": "Kelola kelompok arisan, iuran, dan putar spin wheel dengan rekaman video pemenang.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f0ff",
+  "theme_color": "#3b1d8f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
